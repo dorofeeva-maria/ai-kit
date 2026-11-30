@@ -169,7 +169,10 @@ A new session continues from this file, not from an old conversation.
 
 - Simple words (B1–B2), short sentences, conclusion first, one idea per line or bullet.
 - Limits: the main text of a plan the human approves is about 900 words at most (a small plan,
-  about ten lines); a report reply is about ten lines. Longer material — file tables, APIs, check
+  about ten lines, more only when each line is a decision, check or risk); a report reply is
+  about ten lines by default — a format-specific limit in a skill (e.g. the plan reply's two
+  lines) wins. A doc section or PR description leads with a summary of at most five lines;
+  reference material may be longer as a table or list, never as repeated prose. Longer material — file tables, APIs, check
   answers — goes into a details file linked from the main text and read by agents. The main text
   keeps every decision, every change users see, every check and every risk.
 - Answering a checker, fix the text in place and remove what became stale. Never add an override

@@ -41,7 +41,7 @@ Not the planner's notes or replies: judge the plan, not the reasons given for it
   concerns or grow well past the repo's usual file size.
 - **Forks for the human** are at the top, each with a default; no hidden decision in the middle.
 - **Readable.** The main text breaks the contract's "Writing" rule: over about 900 words (a small
-  plan over about ten lines), details that belong in a linked file, override layers, or a fact
+  plan over about ten lines, unless each line is a decision, check or risk), details that belong in a linked file, override layers, or a fact
   repeated in several sections. Over the word limit is MINOR.
 - **Estimate** plausible for the steps listed.
 - The repo's own rules (layers, patterns, naming) are followed by the plan, not argued with.

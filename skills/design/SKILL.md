@@ -8,6 +8,14 @@ description: Draw or revise interface mock-ups in one reviewable artifact. Use f
 Read the profile's `Design`, each affected app's rules, design system and current screen. Use
 the existing screen and nearby patterns as references. Use the journey outline when one exists.
 
+**Start from the screen as it is now, not from memory.** Draw every affected screen from the base
+branch's code, or from a screenshot of the running app (emulator, dev server, test environment),
+and say which source you used. Each element you keep — text, icon, colour, mark, order — must match
+that source. A difference from the current screen is allowed only when the request or an approved
+decision asks for it; list every such difference on the board next to its frame ("now → will be,
+because …"), so the reviewer can tell a change from a drawing mistake. When you cannot see the
+current screen, say so on the board instead of guessing.
+
 - Make one board for the task. Group frames by app and put them in journey order. Reuse the same
   example data across the flow. Use the device sizes, themes and input modes the profile names.
 - Label each journey frame with its step ID. Show the current and proposed screen where the

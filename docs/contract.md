@@ -108,7 +108,7 @@ Inside a repo that repo's own `AGENTS.md` / `CLAUDE.md` win over the profile and
       plan.md            the plan, when it is too long for the task file
       research/          research, related tasks, facts, their checks
       design/            journeys, mock-ups (with their sources), their checks
-      plan/              the planner's and architect's reports, plan checks
+      plan/              stage plans (`stage-<n>-<slug>.md`), the planner's and architect's reports, plan checks
       <part>/            one per part of the plan (= one PR): develop, review, function and look
                          checks, the PR description draft
         <run>/           a run that left files: <run>.md inside, screenshots and logs beside it
@@ -168,13 +168,15 @@ A new session continues from this file, not from an old conversation.
 ## Writing — plans and docs a person can read
 
 - Simple words (B1–B2), short sentences, conclusion first, one idea per line or bullet.
-- Limits: the main text of a plan the human approves is about 900 words at most (a small plan,
-  about ten lines, more only when each line is a decision, check or risk); a report reply is
-  about ten lines by default — a format-specific limit in a skill (e.g. the plan reply's two
-  lines) wins. A doc section or PR description leads with a summary of at most five lines;
-  reference material may be longer as a table or list, never as repeated prose. Longer material — file tables, APIs, check
-  answers — goes into a details file linked from the main text and read by agents. The main text
-  keeps every decision, every change users see, every check and every risk.
+- **A plan file is at most 200 lines.** A bigger plan is split into stages (a stage = a part / PR or
+  a phase of work): `plan.md` becomes an index (stages, order, status, links; at most 200 lines)
+  and each stage gets its own file `plan/stage-<n>-<slug>.md` of at most 200 lines. A stage file
+  still holds its decisions, files, checks and risks; if it needs more than 200 lines, the stage
+  is too big — split it again. A small plan is about ten lines in the task file (more only when
+  each line is a decision, check or risk).
+- A report reply is about ten lines by default; a format-specific limit in a skill (e.g. the
+  plan reply's two lines) wins. A doc section or PR description leads with a summary of at most
+  five lines; reference material may be longer as a table or list, never as repeated prose.
 - Answering a checker, fix the text in place and remove what became stale. Never add an override
   layer ("section X wins over Y").
 - Say each fact once.

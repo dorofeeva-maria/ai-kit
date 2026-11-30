@@ -109,7 +109,7 @@ All stages: "Your decisions so far: <the human's decisions and approved plan/moc
 Never pass the author's report, reasoning or replies. A checker gets the subject, the request and
 the decisions.
 
-- **Plan checker** — "Follow `<skill>/references/check-plan.md`. Subject: `<ws>/tasks/<status>/<KEY>/plan.md`;
+- **Plan checker** — "Follow `<skill>/references/check-plan.md`. Subject: `<ws>/tasks/<status>/<KEY>/plan.md` and its `plan/stage-*.md` files;
   the repos at `origin/<base>`; `<ws>/architecture.md` if this task amended it. Flag breaks of the contract's "Writing" rule."
 - **Journey checker** — "Follow `<skill>/references/check-journey.md`. Subject:
   `<task>/design/journeys.md` (and the mock-ups `<link>` if drawn); the request; the human's decisions."

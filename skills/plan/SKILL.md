@@ -39,7 +39,9 @@ change to how parts talk to each other. A plan does not make those choices quiet
 
 The plan scales with the task. A small task (one repo, a few files, under half a day) gets about
 ten lines straight in the task file's `## Plan`. A larger one goes into `tasks/<status>/<KEY>/plan.md`,
-linked from `## Plan`. Never pad a small plan with empty sections. The word limit is in the contract, "Writing".
+linked from `## Plan`. Never pad a small plan with empty sections. A plan file is at most 200 lines
+(contract, "Writing"): a bigger plan is an index `plan.md` plus one file per stage,
+`plan/stage-<n>-<slug>.md`, each at most 200 lines.
 
 ## What the plan holds — in this order
 
@@ -84,8 +86,8 @@ linked from `## Plan`. Never pad a small plan with empty sections. The word limi
 8. **Out of scope** — what a reader may expect but this task does not do.
 
 Write for both a person and an agent: short lines, real paths, no prose a reader must interpret.
-Names come from the repo's own vocabulary. Follow the contract's "Writing" rule: the main text
-stays within its word limit; file tables and check answers go to a linked details file.
+Names come from the repo's own vocabulary. Follow the contract's "Writing" rule: every file
+stays within 200 lines; split into stage files instead of growing one.
 
 ## Checks on your own plan before handing it over
 

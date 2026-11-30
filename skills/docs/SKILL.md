@@ -43,7 +43,7 @@ misleads every agent that reads it.
 
 - **Update in place**; prefer changing an existing page over adding a new one. Remove what is no
   longer true — do not leave it with a "deprecated" note unless users need the transition.
-- **Short and clear, for people and for AI**: lead with what to do or what is true; real names,
+- **Short and clear, for people and for AI** (contract, "Writing"): lead with what to do or what is true; real names,
   paths and commands; one example where it saves a paragraph. No marketing, no history of how
   the code got here (that goes to records).
 - Follow the repo's existing docs style, structure and language.

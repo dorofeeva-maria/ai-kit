@@ -110,7 +110,7 @@ Never pass the author's report, reasoning or replies. A checker gets the subject
 the decisions.
 
 - **Plan checker** — "Follow `<skill>/references/check-plan.md`. Subject: `<ws>/tasks/<status>/<KEY>/plan.md`;
-  the repos at `origin/<base>`; `<ws>/architecture.md` if this task amended it."
+  the repos at `origin/<base>`; `<ws>/architecture.md` if this task amended it. Flag breaks of the contract's "Writing" rule."
 - **Journey checker** — "Follow `<skill>/references/check-journey.md`. Subject:
   `<task>/design/journeys.md` (and the mock-ups `<link>` if drawn); the request; the human's decisions."
 - **Mock-up checker** — "Follow `<skill>/references/check-look.md`, part Mock-ups, including its

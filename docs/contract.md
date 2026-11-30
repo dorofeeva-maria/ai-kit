@@ -165,6 +165,17 @@ status: backlog | in work | review | done | dropped · priority: <n> · kind: fe
 
 A new session continues from this file, not from an old conversation.
 
+## Writing — plans and docs a person can read
+
+- Simple words (B1–B2), short sentences, conclusion first, one idea per line or bullet.
+- Limits: the main text of a plan the human approves is about 900 words at most (a small plan,
+  about ten lines); a report reply is about ten lines. Longer material — file tables, APIs, check
+  answers — goes into a details file linked from the main text and read by agents. The main text
+  keeps every decision, every change users see, every check and every risk.
+- Answering a checker, fix the text in place and remove what became stale. Never add an override
+  layer ("section X wins over Y").
+- Say each fact once.
+
 ## Findings — one format for every checker
 
 ```

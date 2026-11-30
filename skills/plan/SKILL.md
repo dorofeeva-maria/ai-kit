@@ -39,7 +39,7 @@ change to how parts talk to each other. A plan does not make those choices quiet
 
 The plan scales with the task. A small task (one repo, a few files, under half a day) gets about
 ten lines straight in the task file's `## Plan`. A larger one goes into `tasks/<status>/<KEY>/plan.md`,
-linked from `## Plan`. Never pad a small plan with empty sections.
+linked from `## Plan`. Never pad a small plan with empty sections. The word limit is in the contract, "Writing".
 
 ## What the plan holds — in this order
 
@@ -84,7 +84,8 @@ linked from `## Plan`. Never pad a small plan with empty sections.
 8. **Out of scope** — what a reader may expect but this task does not do.
 
 Write for both a person and an agent: short lines, real paths, no prose a reader must interpret.
-Names come from the repo's own vocabulary.
+Names come from the repo's own vocabulary. Follow the contract's "Writing" rule: the main text
+stays within its word limit; file tables and check answers go to a linked details file.
 
 ## Checks on your own plan before handing it over
 
@@ -103,7 +104,8 @@ only where you accepted:
 | # | Finding (short) | Accepted / rejected | Where in the plan / why rejected |
 |---|---|---|---|
 
-- Accept what is right, even when it costs work. Fix it in the plan, and say in the table where.
+- Accept what is right, even when it costs work. Fix it in the plan in place, and say in the table
+  where. No override layers; remove stale text (contract, "Writing").
 - Reject a finding that widens the task, argues with the human's decision, or is TASTE — with a
   one-line reason. **Never add to the plan what you rejected**, not even "just in case".
 - A finding you cannot judge (it depends on a fork) goes to the forks at the top.

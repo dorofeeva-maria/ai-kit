@@ -16,6 +16,8 @@ repositories' rules. Use the planned scenario and the configured test environmen
 2. Verify that required checks are green and that all apps and the backend serve the intended
    revisions. Follow the profile for provisioning, fixtures, accounts and access. In a task the
    orchestrator acquires any required shared slots and gives their details to the runner.
+   A step that needs data the environment lacks is not skipped as partial: ask the human to
+   approve the exact data, add it, record it for cleanup, then continue the run.
 3. Follow the real navigation and input path. For cross-app steps, verify the resulting state in
    the other apps. Check relevant console and network errors. Capture screenshots or relevant
    request evidence under the workspace's data rules. Record actual results as you go.

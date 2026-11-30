@@ -55,8 +55,10 @@ misleads every agent that reads it.
 
 Where the repo keeps such records (ADR, a decisions file, a changelog), add each decision of this
 change that a later reader would question: what was decided, the reason, the options rejected,
-the date. Follow the record's own format and numbering. No such place in the repo → the task
-file's `## Decisions` holds them. Decisions that change the system's structure always get a
+the date. Follow the record's own format and numbering. First read the record's header and a few
+entries: each record has a scope (app-wide rules, one module, one page). A decision outside that
+scope goes to the docs of its own scope (the page's or component's docs, the PR description), not
+into a wider record. No such place in the repo → the task file's `## Decisions` holds them. Decisions that change the system's structure always get a
 record — the history survives only where it is written.
 
 ## Record new patterns

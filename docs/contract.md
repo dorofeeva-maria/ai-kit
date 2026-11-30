@@ -172,8 +172,8 @@ A new session continues from this file, not from an old conversation.
   a phase of work): `plan.md` becomes an index (stages, order, status, links; at most 200 lines)
   and each stage gets its own file `plan/stage-<n>-<slug>.md` of at most 200 lines. A stage file
   still holds its decisions, files, checks and risks; if it needs more than 200 lines, the stage
-  is too big — split it again. A small plan is about ten lines in the task file (more only when
-  each line is a decision, check or risk).
+  is too big — split it again. A small plan goes straight into the task file, up to about 50
+  lines; beyond that it is `plan.md`.
 - A report reply is about ten lines by default; a format-specific limit in a skill (e.g. the
   plan reply's two lines) wins. A doc section or PR description leads with a summary of at most
   five lines; reference material may be longer as a table or list, never as repeated prose.

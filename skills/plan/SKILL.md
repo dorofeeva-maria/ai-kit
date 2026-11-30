@@ -37,8 +37,8 @@ change to how parts talk to each other. A plan does not make those choices quiet
 
 ## Size
 
-The plan scales with the task. A small task (one repo, a few files, under half a day) gets about
-ten lines straight in the task file's `## Plan`. A larger one goes into `tasks/<status>/<KEY>/plan.md`,
+The plan scales with the task. A small task (one repo, a few files, under half a day) gets up to about
+50 lines straight in the task file's `## Plan`. A larger one goes into `tasks/<status>/<KEY>/plan.md`,
 linked from `## Plan`. Never pad a small plan with empty sections. A plan file is at most 200 lines
 (contract, "Writing"): a bigger plan is an index `plan.md` plus one file per stage,
 `plan/stage-<n>-<slug>.md`, each at most 200 lines.

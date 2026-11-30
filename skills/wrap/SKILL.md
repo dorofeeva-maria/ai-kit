@@ -1,6 +1,6 @@
 ---
 name: wrap
-description: End of the working day in one session — settle the session's background work (wait for what is about to finish, stop what is long, say what happened to each), then print right in the session a short recap to copy onto paper - what was done, what is being done now, which stage the task is at and which stage comes next, and the PRs (MRs on GitLab) of this task only that can be handed over for review, with links. Commits nothing, pushes nothing, writes no file, calls the code host read-only, starts no agents. A personal session with no code gets only the background and the recap. Use for "wrap", "wrap up", "end of day", "stop for today", "shutdown", when the human's alarm rings and they close the day in each open session.
+description: End of the working day in one session — settle the session's background work (wait for what is about to finish, stop what is long, say what happened to each), then print right in the session a short recap to copy onto paper - what was done, what is being done now, which stage the task is at and which stage comes next, and the PRs (MRs on GitLab) of this task only that can be handed over for review, with links — and ends with a ready compact command for the human to send, so tomorrow's "continue" starts from a small context. Commits nothing, pushes nothing, writes no file, calls the code host read-only, starts no agents. A personal session with no code gets only the background and the recap. Use for "wrap", "wrap up", "end of day", "stop for today", "shutdown", when the human's alarm rings and they close the day in each open session.
 ---
 
 # wrap — close the day in this session
@@ -12,7 +12,8 @@ short recap. Nothing else.
 **You write nothing.** No commit, no push, no stash, no file, no task file edit, no folder move, no
 PR change, no reminder, hook, schedule or time setting, no agent started. Unfinished work stays
 exactly as it is — `task` (or the human) commits it later. The only output is the message in the
-session. No closing phrase at the end: the human says that themselves.
+session, ending with the compact line (step 5). No closing phrase at the end: the human says that
+themselves.
 
 Answer in the place's language (`.claude/kit-profile.md`, heading `Language`); default: the
 language the human speaks in this session.
@@ -116,6 +117,29 @@ Ready for review: [!123 Title](link) · [!124 Title](link)
 A session without a task: the first line is the topic instead of the key. A personal session (no
 code, no PRs): only the title, Done, Now, Stage → next and Background.
 
+## 5. Compact — the last line
+
+After the recap, give the human one ready line to send that compacts the session overnight. You
+cannot run it yourself: a tool's built-in commands are the human's, so print it as a code line to
+copy. It is the very last thing in the message.
+
+- **Claude Code** — `/compact` with focus instructions in the place's language, built from the
+  recap: the key and title, stage → next stage, the trees and branches with uncommitted or
+  unpushed work, the PRs named in the recap, background that was stopped and where its edits are,
+  and — in a task session — "the task file `tasks/<status>/<KEY>/<KEY>.md` holds the state". One
+  line, no secrets, nothing the recap does not say.
+
+  ```text
+  /compact Keep: T-012 — export to CSV; stage: part 2 of 3, review 2/3 → next: docs; worktrees/T-012/api has 3 uncommitted files; PR !123 ready; the task file holds the state
+  ```
+
+- **A tool whose compact takes no instructions** (Codex `/compact`) — the bare command.
+- **No compact in the tool**, or the session is still short (a few exchanges) — leave the line
+  out.
+
+If the conversation is ahead of the task file, the recap already says so; the compact line keeps
+that difference too, since the task file alone would lose it.
+
 ## Why this shape
 
 - Writing a concrete plan for an unfinished goal frees the mind from intrusive thoughts about it
@@ -125,3 +149,6 @@ code, no PRs): only the title, Done, Now, Stage → next and Background.
   session, the same output each time.
 - Ready-made handoff skills and wrap-up commands write to files and know nothing of the code host
   or the task's stages; here the task file already holds the state, and the PRs come from the host.
+- Compacting at the end of the day is the kit's rule for the session's size (contract,
+  "Orchestrator size"): every turn pays for the whole context again, so "continue" tomorrow should
+  start from the recap and the task file, not from the whole day's conversation.

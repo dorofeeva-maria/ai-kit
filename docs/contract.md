@@ -42,7 +42,7 @@ Coordinators: `task`, `project`, `research`, `brainstorm` (invent something new)
 among solutions that exist).
 Tools for the human: `prs` (one person's open PRs across the workspace, with what each waits for;
 read-only), `wrap` (end of the day in one session: settles background work and prints a short
-recap with the stage and this task's PRs ready for review; writes nothing).
+recap with the stage and this task's PRs ready for review, then a ready `/compact` line for the human; writes nothing).
 Tools for any session that talks to the human (loaded by that session itself, start no agents):
 `debate` (honest argument when the human's words disagree with research or sources, or on request).
 Stage skills (loaded by the implementer, also usable by hand): `product`, `architecture`, `setup`,

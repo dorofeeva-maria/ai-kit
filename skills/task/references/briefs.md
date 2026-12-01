@@ -69,7 +69,7 @@ All stages: "Your decisions so far: <the human's decisions and approved plan/moc
 - **mock-ups** — "Follow `ai-kit:design` or the profile's Design stage. Draw one self-contained
   HTML page from the real design system `<profile Design>` and the real texts: one frame per state
   named in `<task>/design/journeys.md`, each labelled with its step (e.g. J2.4), so every state of this
-  task is there. A state you need that no journey names → say so in your reply. Screen sizes:
+  task is there. Every element must bring information (design skill, "Every element brings information"). A state you need that no journey names → say so in your reply. Screen sizes:
   `<profile Design>`. Write `<task>/design/mockups.html`."
 - **end-to-end** — "Follow `ai-kit:e2e` with the approved scenario and the profile's
   End-to-end rules. Report the environment, revisions, actual results, evidence and changes

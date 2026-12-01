@@ -20,6 +20,10 @@ Subject: one page with every screen and state of the task.
   dialog, picker, button, field), open its code or a running example and compare header, close
   control, handle, spacing and order. A drawn variant that the component does not have, and that
   the board does not list as "now -> will be", is a finding.
+- **Every element brings new information.** Name each icon, label, chip, line, colour or badge that
+  adds nothing the person needs, or repeats another element (the same icon on every row, a value
+  shown nearby, a title repeated in a button), as a finding. One the current screen already has is
+  not a finding.
 - **Every state:** empty, loading, one, many, very long text, error, no permission, disabled,
   success, and what happens after each action.
 - **Data agrees** between screens and between apps: the same thing has the same name, value and

@@ -110,17 +110,18 @@ At every level: a question whose answer changes a screen, a contract or the scop
 questions get your recommended default, recorded as "default, not confirmed".
 
 **A change after approval runs the whole flow again, for the change only.** When the human adds
-or changes something after the mock-ups or the plan were approved, do not jump to code. Record it
-in `Decisions` (quoted, dated), mark the affected parts paused, and run for the delta, at the
-task's size and stops level:
+or changes something after the mock-ups or the plan were approved, do not jump to code. It is
+still the same task: **amend** the existing journeys, board and plan — never start new ones.
+Record it in `Decisions` (quoted, dated), mark the affected parts paused, and run for the delta,
+at the task's size and stops level:
 
 1. Research (step 2) — inside always; outside research and brainstorm if the change is new.
 2. Questions (step 3) the change opens.
-3. Journeys (step 3b) — update the affected journeys.
-4. Mock-ups (step 4) — redraw on the same board, with a changelog line.
+3. Journeys (step 3b) — edit or add steps in the same `journeys.md`.
+4. Mock-ups (step 4) — redraw or add frames on the same board, with a changelog line.
 5. The combined check of journeys and mock-ups → **stop** for the human's approval (`approve`).
-6. Plan (step 5) — a stage file for the change, the estimate updated → plan check → **stop** for
-   approval (`approve`).
+6. Plan (step 5) — add the new steps to the same plan, in the parts they touch, estimate updated
+   → plan check → **stop** for approval (`approve`).
 7. Implementation and checks (steps 6–7) for the affected parts, each checked independently,
    then the end-to-end and handoff steps again for what changed.
 

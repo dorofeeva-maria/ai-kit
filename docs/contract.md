@@ -180,6 +180,11 @@ A new session continues from this file, not from an old conversation.
 - Answering a checker, fix the text in place and remove what became stale. Never add an override
   layer ("section X wins over Y").
 - Say each fact once.
+- **Every id has a name.** A part, stage, step, round or finding id (`W1`, `P1`, `stage-2`, `MINOR-1`)
+  is never alone: it goes with a short name in plain words that says what it is — "W1 (admin: export
+  button in the page header)", "MINOR-1 (chosen tile text colour)". Write the name at least the first
+  time in each file, table and message to the human, and every time in a State line or a recap. A
+  reader who comes back hours later must understand the line without opening the plan.
 
 ## Findings — one format for every checker
 

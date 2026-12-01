@@ -42,7 +42,7 @@ Not the planner's notes or replies: judge the plan, not the reasons given for it
 - **Forks for the human** are at the top, each with a default; no hidden decision in the middle.
 - **Readable.** Any plan file over 200 lines is MUST: the human cannot approve it; it must be split
   into an index and stage files (contract, "Writing"). Also flag a small plan in the task file over about 50
-  lines, override layers ("X wins over Y"), and a fact
+  lines, a part, stage or step id without a human name beside it, override layers ("X wins over Y"), and a fact
   repeated in several sections (MINOR).
 - **Estimate** plausible for the steps listed.
 - The repo's own rules (layers, patterns, naming) are followed by the plan, not argued with.

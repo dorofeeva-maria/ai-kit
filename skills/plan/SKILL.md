@@ -86,7 +86,8 @@ linked from `## Plan`. Never pad a small plan with empty sections. A plan file i
 8. **Out of scope** — what a reader may expect but this task does not do.
 
 Write for both a person and an agent: short lines, real paths, no prose a reader must interpret.
-Names come from the repo's own vocabulary. Follow the contract's "Writing" rule: every file
+Names come from the repo's own vocabulary. Every part, stage and step has a short human name
+beside its id ("P1 — PDA tracker grid"), never an id alone (contract, "Writing"). Follow the contract's "Writing" rule: every file
 stays within 200 lines; split into stage files instead of growing one.
 
 ## Checks on your own plan before handing it over

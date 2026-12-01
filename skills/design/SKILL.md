@@ -21,6 +21,11 @@ current screen, say so on the board instead of guessing.
 - Label each journey frame with its step ID. Show the current and proposed screen where the
   comparison helps. Draw the relevant loading, empty, error, permission and other states, plus
   what happens after each action.
+- **Draw an existing component as it is.** When a frame uses a component the product already has
+  (a sheet, a dialog, a picker, a button, a field), draw it the way that component renders now —
+  its header, close control, handle, spacing and order — from its code or a running example, not
+  from memory or a general pattern. This holds for every mock-up and canvas. A change to the
+  component itself is a "now -> will be" difference with a reason, like any other.
 - Reuse components, tokens and product terminology. Mark extensions and new components so the
   reviewer can see what the design system needs. Preserve behavior outside the agreed scope.
 - Show meaningful variants together with their trade-offs. Keep the board focused on the screens

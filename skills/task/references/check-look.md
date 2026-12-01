@@ -16,6 +16,10 @@ Subject: one page with every screen and state of the task.
 
 - **Real parts.** Components, tokens (colours, spacing, type) and icons exist in the design system;
   a new one is named as new, with a reason.
+- **Existing components drawn as they are.** For each existing component on the board (sheet,
+  dialog, picker, button, field), open its code or a running example and compare header, close
+  control, handle, spacing and order. A drawn variant that the component does not have, and that
+  the board does not list as "now -> will be", is a finding.
 - **Every state:** empty, loading, one, many, very long text, error, no permission, disabled,
   success, and what happens after each action.
 - **Data agrees** between screens and between apps: the same thing has the same name, value and
